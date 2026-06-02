@@ -291,7 +291,6 @@ window.DashboardSection = (function () {
           </div>
         </div>
       </section>
-<!--
       <!-- Testimonials -->
       <section class="home-tst">
         <div class="section-hdr">
@@ -308,7 +307,7 @@ window.DashboardSection = (function () {
           </div>
         </div>
       </section>
--->
+
       <!-- CTA Banner -->
       <section class="home-cta">
         <div>
